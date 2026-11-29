@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** |abdul jarjiz m| **Reg. No.:** |26018371 |
+| **Name:** |PRADHICSHA| **Reg. No.:** |26011257|
 |---|---|---|---|
-| **Date:** |28/11/20226 | **Batch / Section:** |30 |
+| **Date:** |28/11/20226 | **Batch / Section:** |19EE305 |
 
 
 ---
